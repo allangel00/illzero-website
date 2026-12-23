@@ -426,7 +426,6 @@ footer {
     header {
         min-height: auto;
         padding: 25px 15px;
-
         flex-direction: column;
         gap: 25px;
     }
@@ -444,10 +443,10 @@ footer {
     .hero {
         min-height: auto;
         padding: 60px 7%;
-
         grid-template-columns: minmax(0, 1fr);
         gap: 45px;
-            /* MOBILE HERO CONTENT */
+    }
+
     .hero-copy {
         width: 100%;
         display: flex;
@@ -472,15 +471,10 @@ footer {
     .enter {
         align-self: flex-start;
     }
-    }
 
     .hero-image {
         height: 420px;
         transform: none;
-    }
-
-    .artist-logo {
-        width: 250px;
     }
 
     .subtitle {
@@ -491,7 +485,6 @@ footer {
     section:not(.hero) {
         padding: 80px 8%;
     }
-
 }
 
 
@@ -679,4 +672,115 @@ footer {
     color: #555 !important;
     font-size: 9px !important;
     letter-spacing: 4px;
+}
+/* ABOUT TEXT */
+
+.about-text {
+    max-width: 750px;
+}
+
+.about-en {
+    color: #eeeeee !important;
+    font-size: 13px !important;
+    line-height: 2.5 !important;
+    letter-spacing: 1px;
+}
+
+.about-jp {
+    color: #777777 !important;
+    font-size: 11px !important;
+    line-height: 2.5 !important;
+    letter-spacing: 2px;
+    margin-top: 25px;
+}
+.about-text {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    color: #eeeeee !important;
+}
+
+.about-text p {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    color: #eeeeee !important;
+}
+/* =========================
+   PRESS / ACHIEVEMENTS
+========================= */
+
+.press-list {
+    max-width: 900px;
+    margin-top: 50px;
+}
+
+.press-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    border: 1px solid #292929;
+    background: #0c0c0c;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.press-card:hover {
+    border-color: #d00035;
+    background: #120008;
+    transform: translateX(8px);
+}
+
+.press-media {
+    color: #d00035;
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.press-info h3 {
+    color: #eeeeee;
+    font-size: 16px;
+    margin: 18px 0 12px;
+    letter-spacing: 1px;
+}
+
+.press-info p {
+    color: #666666;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.press-arrow {
+    color: #d00035;
+    font-size: 25px;
+    margin-left: 20px;
+}
+
+@media (max-width: 700px) {
+    .press-card {
+        padding: 22px 16px;
+    }
+
+    .press-info h3 {
+        font-size: 13px;
+    }
+}
+/* HERO TEXT ALIGNMENT FIX */
+
+.hero-copy {
+    align-items: center;
+}
+
+.hero-copy .eyebrow,
+.hero-copy .subtitle,
+.hero-copy .hero-small {
+    text-align: center;
+}
+
+.hero-copy .artist-logo {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
 }
