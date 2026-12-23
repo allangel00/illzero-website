@@ -688,3 +688,14 @@ footer {
     margin-right: auto;
     object-position: center;
 }
+/* FIX LOGO POSITION */
+
+.hero-copy .artist-logo {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 500px;
+    max-width: 100%;
+    margin: 20px 0;
+}
