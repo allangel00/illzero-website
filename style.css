@@ -663,3 +663,28 @@ footer {
     align-self: center;
     text-align: center;
 }
+/* HERO CENTER ALIGNMENT */
+
+.eyebrow,
+.artist-logo,
+.subtitle {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.eyebrow,
+.subtitle {
+    text-align: center;
+}
+
+.artist-logo {
+    display: block;
+}
+.artist-logo {
+    display: block;
+    width: 500px;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    object-position: center;
+}
