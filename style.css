@@ -447,6 +447,31 @@ footer {
 
         grid-template-columns: minmax(0, 1fr);
         gap: 45px;
+            /* MOBILE HERO CONTENT */
+    .hero-copy {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .eyebrow,
+    .subtitle,
+    .hero-small {
+        text-align: center;
+    }
+
+    .artist-logo {
+        width: 250px;
+        max-width: 100%;
+        margin: 20px auto;
+        position: static;
+        transform: none;
+    }
+
+    .enter {
+        align-self: flex-start;
+    }
     }
 
     .hero-image {
@@ -654,59 +679,4 @@ footer {
     color: #555 !important;
     font-size: 9px !important;
     letter-spacing: 4px;
-}
-/* LOGO TEXT ALIGNMENT */
-
-.eyebrow,
-.artist-logo,
-.subtitle {
-    align-self: center;
-    text-align: center;
-}
-/* HERO CENTER ALIGNMENT */
-
-.eyebrow,
-.artist-logo,
-.subtitle {
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.eyebrow,
-.subtitle {
-    text-align: center;
-}
-
-.artist-logo {
-    display: block;
-}
-.artist-logo {
-    display: block;
-    width: 500px;
-    max-width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-    object-position: center;
-}
-/* FIX LOGO POSITION */
-
-.hero-copy .artist-logo {
-    position: relative;
-    left: 50%;
-    transform: translateX(-50%);
-
-    width: 500px;
-    max-width: 100%;
-    margin: 20px 0;
-}
-@media (max-width: 768px) {
-    .hero-copy .artist-logo {
-        display: block;
-        width: 500px;
-        max-width: 100%;
-        margin-left: auto;
-        margin-right: auto;
-        position: static;
-        transform: none;
-    }
 }
