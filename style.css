@@ -699,3 +699,14 @@ footer {
     max-width: 100%;
     margin: 20px 0;
 }
+@media (max-width: 768px) {
+    .hero-copy .artist-logo {
+        display: block;
+        width: 500px;
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+        position: static;
+        transform: none;
+    }
+}
