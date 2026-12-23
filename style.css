@@ -784,3 +784,32 @@ footer {
     margin-left: auto;
     margin-right: auto;
 }
+/* PRESS LINK FIX */
+.press-card,
+.press-card:link,
+.press-card:visited,
+.press-card:hover,
+.press-card:active {
+    color: inherit;
+    text-decoration: none;
+}
+
+.press-card {
+    display: flex;
+    width: 100%;
+    background: #0c0c0c;
+    border: 1px solid #292929;
+}
+
+.press-card .press-media,
+.press-card .press-arrow {
+    color: #d00035;
+}
+
+.press-card .press-info h3 {
+    color: #eeeeee;
+}
+
+.press-card .press-info p {
+    color: #666666;
+}
